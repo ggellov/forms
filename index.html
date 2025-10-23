@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Первое задание по DHTML</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <h1>Мое первое DHTML задание</h1>
+
+    <div class="task">
+        <h2>1. Подтверждение действия</h2>
+        <input type="text" id="text1" placeholder="Текст появится здесь">
+        <input type="checkbox" id="check1">
+        <label for="check1">Активировать</label>
+        <br>
+        <button onclick="number1()">Нажми на меня</button>
+    </div>
+
+    <div class="task">
+        <h2>2. Блокировка поля</h2>
+        <input type="text" id="text2" placeholder="Это поле можно блокировать">
+        <button onclick="number2_lock()">Заблокировать</button>
+        <button onclick="number2_unlock()">Разблокировать</button>
+    </div>
+
+    <div class="task">
+        <h2>3. Поля с фокусом</h2>
+        <input type="text" id="pole1" placeholder="Поле 1">
+        <input type="text" id="pole2" placeholder="Поле 2">
+        <input type="text" id="pole3" placeholder="Поле 3">
+    </div>
+
+    <div class="task">
+        <h2>4. Чекбоксы и поля</h2>
+        <div class="checkbox-group">
+            <input type="checkbox" id="chk1" checked>
+            <label for="chk1">Показать поле 1</label>
+            <input type="text" id="txt1" placeholder="Поле 1">
+        </div>
+        <div class="checkbox-group">
+            <input type="checkbox" id="chk2">
+            <label for="chk2">Показать поле 2</label>
+            <input type="text" id="txt2" placeholder="Поле 2">
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
